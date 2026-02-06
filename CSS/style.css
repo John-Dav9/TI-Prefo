@@ -139,35 +139,96 @@ a:hover { text-decoration: underline; }
   font-size: 18px;
 }
 
-
-
-
-
-/* ===========================
-   Cards
-=========================== */
+/* STYLE POUR LES CARDS */
+.cards {
+  margin-top: 18px;
+}
 .card {
-  border: 1px solid #0e2ebf;
-  border-radius: 75px;
-  padding: 14px 14px;
+  float: left;
+  width: 48%;
+  margin: 0 2% 50px 0;
+  border: 1px solid #0bd8ac;
+  border-radius: 25px;
+  background: #fafafa;
+  height: 150px;       /* fixe */
+  overflow: hidden; 
+  transition: 0.2s;
+  box-sizing: border-box;
 }
 
-#rapport{
-    background-color: rgb(214, 162, 187);
+.card:hover{
+  box-shadow: 0 8px 18px rgba(0,0,0,0.08);
+  transform: translateY(-2px);
 }
-#parcours{
-    background-color: rgb(227, 195, 105);
+
+.card.right { margin-right: 0; }
+
+.card a {
+  display: block;
+  padding: 16px 16px;
+  color: #111;
 }
-#conclusion{
-    background-color: rgb(96, 180, 183);
+
+.card a{ text-decoration: none; }
+.card a:hover{ text-decoration: none; }
+
+
+.card .small {
+  font-size: 12px;
+  color: #555;
+  margin: 8px 0 0 0;
 }
-.conclusion{
-    max-width: max-content;
-    max-height: max-content;
+
+#rapport {
+  border-color: #169ae7;
+  background: url("../images/rapport.jpg") no-repeat center center;
+  background-size: 100% auto  ;
+  background-color: #0bd8ac;
+} 
+
+#rapport h3 {
+  color: #246ae3;
+  font-size: 22px;
 }
-#Interview{
-    background-color: #bbe293;
+#rapport .small {
+  color: #e9c01f;
+  font-size: 15px;
+  font-weight: bold;
 }
+#parcours { 
+  border-color: #f39c12; 
+  background: url("../images/parcours.jpg") no-repeat center center;
+  background-size: 100% auto  ;
+  background-color: #73a3ec;
+}
+#parcours .small {
+  color: #c7eacb;
+  font-size: 15px;
+  font-weight: bold;
+}
+#interview { 
+  border-color: #0a58ca; 
+  background: url("../images/interview.jpg") no-repeat center center;
+  background-size: 100% auto  ;
+  background-color: rgb(221, 147, 176);
+}
+#interview h3 {
+  color: #cfd5ec;
+  font-size: 22px;
+}
+#interview .small {
+  color: #7471da;
+  font-size: 15px;
+  font-weight: bold;
+}
+#conclusion { 
+  border-color: #28a745; 
+  background: url("../images/conclusion1.jpg") no-repeat center center;
+  background-size: 100% auto  ;
+  background-color: #efbb0e;
+}
+
+.clearfix { clear: both; }
 
 /* ===========================
    Footer
