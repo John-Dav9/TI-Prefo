@@ -75,7 +75,7 @@ a:hover { text-decoration: underline; }
 .menu{
   float: left;
   width: 220px;
-  background:#459898;
+  background:#2cbab7;
   border:2px solid #d06363;
   padding:5px 8px;
   box-sizing: border-box;
@@ -114,37 +114,33 @@ a:hover { text-decoration: underline; }
   border-color: #0a58ca;
 }
 
-/* ===========================
-   Sections
-=========================== */
-.section{
-    padding: 15px;
-    max-width: max-content;
-    max-height: max-content;
-}
-section{
-    position: relative;
-    left: 200px;
-    top: -155px;
+/* STYLE DU CONTENU DE LA PAGE */
+.content{
+  float: left;
+  margin-left: 20px;
+  width: calc(100% - 220px - 20px);  
+  min-height: 520px;
+  border: 2px solid blue;
+  padding: 15px;
+  border-radius: 20px;
 }
 
-/* ===========================
-   Columns without flex/grid
-   Use inline-block; optional floats later
-=========================== */
-.cols {
-  margin-top: 14px;
-  color: #111;        /* supprime les espaces */
-  width: 900px;
-  height: fit-content;
+.content h2{
+  margin: 0;                 
+  font-size: 24px;
+  border-bottom:2px solid #eee;
+  padding-bottom:10px;
 }
-.cols > .card {
-  display: inline-block;
-  vertical-align: auto;
-  width: 45%;
-  margin: 0 0.5% 50px 0;
-  font-size: 14px;
+
+.content p { margin-top: 12px; }
+
+.content h3 {
+  margin: 0 0 6px 0;
+  font-size: 18px;
 }
+
+
+
 
 
 /* ===========================
