@@ -1,60 +1,84 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./CSS/style.css">
-    <title>TI-PREFO2026</title>
+  <meta charset="utf-8">
+  <title>Accueil — SITE DE PREFORMATION</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-    <div class="container">
-        <header>
-            <h1>Projet de fin de préformation  -- Web 2026</h1>
-            <h2> Site de présentation de <strong>JOHN DAVID TCHOMGUI</strong></h2>
-        </header>
+<body id="top">
 
-        <nav>
-            <ul>
-                <li><a href="index.html">Accueil</a> </li>
-                <li><a href="rapport.html"> Rapport</a></li>
-                <li><a href="interview.html">Interview</a></li>
-                <li><a href="parcours.html">Parcours</a></li>
-                <li><a href="conclusion.html">Conclusion</a></li>
-            </ul>
-        </nav>
+  <div class="wrapper">
 
-        <section class="section">
-            
-            <div class="cols">
-                <a class="card" href="rapport.html" id="rapport">
-                    <h3 class="card__title">RAPPORT</h3>
-                    <p class="card__text">Un apperçu de l'entreprise <strong>NECOTEC</strong></p>    
-                </a>
-                
-                <a class="card" href="interview.html" id="Interview">
-                    <h3 class="card__title">INTERVIEW</h3>
-                    <p class="card__text">Un apperçu de l'interview avec <strong>LOIC ARTHUR TCHUENKAM</strong></p>
-                </a>
+    <div class="header">
+      <div class="title-box">
+        <h1>SITE DE PREFORMATION — <strong>John David TCHOMGUI</strong></h1>
+        <p>Projet de fin de préformation (février 2026)</p>
+      </div>
+    </div>
 
-                <a class="card" href="parcours.html" id="parcours">
-                    <h3 class="card__title">PARCOURS</h3>
-                    <p class="card__text">Un apperçu de mon parcours : <strong>JOHN DAVID</strong>, de enseignant à WEBDEVELOPPER</p>
-                </a>
+    <div class="main">
+      <div class="layout">
 
-                <a class="card" href="conclusion.html" id="conclusion">
-                    <h3 class="card__title">CONCLUSION</h3>
-                    <p class="card__text">Ma réflexion suite à l'interview, et sur le futur de la formation et le métier de web developper</p>
-                </a>
+        <div class="menu">
+          <h2>Menu</h2>
+          <ul>
+            <li><a class="active" href="index.html">Accueil</a></li>
+            <li><a href="rapport.html">Rapport</a></li>
+            <li><a href="interview.html">Interview</a></li>
+            <li><a href="parcours.html">Parcours</a></li>
+            <li><a href="conclusion.html">Conclusion</a></li>
+          </ul>
+        </div>
+
+        <div class="content">
+          <h2>Bienvenue</h2>
+          <p>
+            Ce site présente mon travail de fin de préformation : rapport d’entreprise, interview
+            d’un développeur web, mon parcours et mes réflexions.
+          </p>
+
+          <div class="cards">
+            <div class="card" id="rapport">
+              <a href="rapport.html">
+                <h3>Rapport</h3>
+                <p class="small">Présentation de l’<mark>entreprise   DECOTEC et</mark> du contexte professionnel.</p>
+              </a>
             </div>
-           
-        </section>
-        <footer class="site-footer">
-            <div class="footer">
-            <p class="footer__text">
-            © 2026 - TI-Préformation WebDev : CF2M Tous droits réservés®
-            </p>
+
+            <div class="card right" id="interview">
+              <a href="interview.html">
+                <h3>Interview</h3>
+                <p class="small">Questions du questionnaire + réponses du développeur.</p>
+              </a>
             </div>
-        </footer>
-    </div>    
+
+            <div class="card" id="parcours">
+              <a href="parcours.html">
+                <h3>Parcours</h3>
+                <p class="small">Mon parcours personnel et mes objectifs.</p>
+              </a>
+            </div>
+
+            <div class="card right" id="conclusion">
+              <a href="conclusion.html">
+                <h3>Conclusion</h3>
+                <p class="small">Réflexions pers<mark>onnelles et su</mark>ite après la préformation.</p>
+              </a>
+            </div>
+
+            <div class="clearfix"></div>
+          </div><!-- /.cards -->
+
+        </div><!-- /.content -->
+
+      </div><!-- /.layout -->
+    </div><!-- /.main -->
+
+    <div class="footer">
+      <span>© 2026 — Projet de fin de préformation Web Dev — CF2M</span>
+    </div>
+
+  </div><!-- /.wrapper -->
+
 </body>
 </html>
