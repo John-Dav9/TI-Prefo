@@ -14,16 +14,60 @@ body {
 a { color: #0a58ca; text-decoration: none; }
 a:hover { text-decoration: underline; }
 
-/* STYLE POUR L'ENTETE */
-
-header{
-    text-align: center;
-    background-color: rgb(11, 27, 42);
-    color: aliceblue;
+.ensemble{
+  width: 1024px;
+  margin: 0 auto;
+  background:#fff;
+  border:1px solid #ddd;
 }
 
-header h2 strong{
-    color: aquamarine;
+.main{
+  padding: 18px 20px; 
+}
+
+.layout{
+  width: 100%;
+  overflow: hidden; 
+}
+
+/* STYLE POUR L'ENTETE */
+
+.header{
+  height: 160px;
+  background: #0f172a ;
+  
+  background-size: cover;
+  border-bottom: 1px solid #ddd;
+  position: relative;
+  text-align: center;
+}
+
+.header .title-box{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  transform: translate(-50%, -50%);
+  color: #fff;
+}
+
+.header .title-box h1{
+  margin: 0 0 6px 0;
+  font-size: 32px;
+  font-weight: bold;
+  text-shadow: 2px 2px 5px red;
+}
+
+.header .title-box p{
+  margin: 0;
+  font-size: 22px;
+  text-shadow: 1px 1px 3px rgb(150, 20, 226);
+}
+
+
+.header h1 strong {
+  color: #a50dd3;
+  text-shadow: #14d91e 2px 2px 5px;
 }
 
 /* STYLE POUR LA NAVBAR */
