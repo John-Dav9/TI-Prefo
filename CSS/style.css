@@ -36,8 +36,8 @@ a:hover { text-decoration: underline; }
 .header{
   height: 160px;
   background: #0f172a ;
-  
-  background-size: cover;
+  background-image: url("../images/header.jpg");
+  background-size: 100% auto;
   border-bottom: 1px solid #ddd;
   position: relative;
   text-align: center;
@@ -50,6 +50,8 @@ a:hover { text-decoration: underline; }
   width: 100%;
   transform: translate(-50%, -50%);
   color: #fff;
+  
+  backdrop-filter: blur(2px);
 }
 
 .header .title-box h1{
@@ -75,13 +77,13 @@ a:hover { text-decoration: underline; }
 
 .menu{
   float: left;
-  width: 220px;
+  width: 150px;
   background:#2cbab7;
   border:2px solid #d06363;
   padding:5px 8px;
   box-sizing: border-box;
-  position: sticky;
-  top: 0px;
+  position: fixed;
+  top: 180px;
   box-shadow: 2px 2px #f3e306;
 }
 
@@ -117,13 +119,15 @@ a:hover { text-decoration: underline; }
 
 /* STYLE DU CONTENU DE LA PAGE */
 .content{
-  float: left;
+ 
   margin-left: 20px;
   width: calc(100% - 220px - 20px);  
   min-height: 520px;
   border: 2px solid blue;
   padding: 15px;
   border-radius: 20px;
+  position: relative;
+  left: 200px;
 }
 
 .content h2{
@@ -230,6 +234,32 @@ a:hover { text-decoration: underline; }
 }
 
 .clearfix { clear: both; }
+/* STYLE POUR LA PAGE DES QUESTIONS ET R2PONSES */
+
+.qa {
+  border: 1px solid #3ae6e6;
+  background: #fcfcfc;
+  padding: 12px 12px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+}
+
+.question {
+  margin: 0 0 8px 0;
+  font-weight: bold;
+  color: #0f172a;
+  background: #eef3ff;
+  border-left: 5px solid #0a58ca;
+  padding: 8px 10px;
+}
+
+.answer {
+  margin: 0;
+  color: #111;
+  background: #f6fff1;
+  border-left: 5px solid #2e7d32;
+  padding: 8px 10px;
+}
 
 /* STYLE SUR LE FOOTER */
 .footer{
