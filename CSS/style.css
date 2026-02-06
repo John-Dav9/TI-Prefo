@@ -71,21 +71,47 @@ a:hover { text-decoration: underline; }
 }
 
 /* STYLE POUR LA NAVBAR */
-nav{
-    background-color: rgb(70, 206, 206);
-    color: black;
-    max-width: 140px;
-    position: sticky;
-    align-items: center;
+
+.menu{
+  float: left;
+  width: 220px;
+  background:#459898;
+  border:2px solid #d06363;
+  padding:5px 8px;
+  box-sizing: border-box;
+  position: sticky;
+  top: 0px;
+  box-shadow: 2px 2px #f3e306;
 }
-nav ul li a{
-    text-decoration: none;
-    color: black;
-    cursor: pointer;
+
+.menu h2 {
+  margin: 0 0 10px 0;
+  font-size: 15px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
 }
-nav ul{
-    list-style: none;
-    margin: 0;
+
+.menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li { margin: 0 0 8px 0; }
+
+.menu a {
+  display: block;
+  padding: 5px 10px;
+  text-decoration: none;
+  color: #111;
+}
+
+.menu a:hover { background: #6abace; }
+
+.menu a.active {
+  background: #7092c7;
+  color: #f3e306;
+  border-color: #0a58ca;
 }
 
 /* ===========================
